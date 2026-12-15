@@ -103,3 +103,4 @@ dialog#lb::backdrop{background:#f7f5f1}dialog#lb[open]{display:flex;flex-directi
 .nat h3.ns{font:400 14px var(--f);letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:34px 0 8px}
 .nr{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) minmax(0,1.2fr);gap:6px 24px;padding:11px 0;border-top:1px solid var(--ln);font-size:16px}.nr b{font-weight:400;color:var(--fg)}.nr span{color:var(--mute)}.nr.nh{font-size:13px;letter-spacing:.08em;text-transform:uppercase;border-top:0;padding-bottom:6px}
 @media(max-width:720px){.nr{grid-template-columns:1fr}.nr.nh{display:none}.nr span:empty{display:none}}
+.ng{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:28px 22px;margin-bottom:8px}.nx{margin:0}.nx img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;mix-blend-mode:multiply}.nx figcaption{font-size:15px;color:var(--mute);margin-top:8px;border-top:1px solid var(--ln);padding-top:8px}
