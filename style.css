@@ -97,3 +97,4 @@ dialog#lb::backdrop{background:#f7f5f1}dialog#lb[open]{display:flex;flex-directi
 @media(max-width:1000px){.tex,.cols4{grid-template-columns:repeat(2,1fr)}.app{grid-template-columns:repeat(2,1fr)}.cust,.cb{grid-template-columns:1fr}.cb:nth-child(even) .cp{order:0}}
 @media(max-width:560px){.tex,.cols4,.app{grid-template-columns:1fr}.hero{height:78vh}.hv .acts{flex-direction:column;align-items:flex-start}}
 .band{padding-left:max(var(--g),calc((100vw - 1400px)/2 + var(--g)));padding-right:max(var(--g),calc((100vw - 1400px)/2 + var(--g)))}
+.mimg.sm{max-width:420px;margin-left:auto;margin-right:auto}.wall.sm{columns:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}.wall.sm .fig{margin:0}.wall.sm .lbb img{aspect-ratio:1;object-fit:cover}.wall.sm figcaption{display:none}
