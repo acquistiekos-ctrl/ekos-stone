@@ -127,3 +127,4 @@ dialog#lb::backdrop{background:#f7f5f1}dialog#lb[open]{display:flex;flex-directi
 .fs{font-size:15px;color:#555}.ci p{margin-bottom:18px}.ci a{border-bottom:1px solid var(--ln)}
 @media(max-width:1000px){.bar{flex-wrap:wrap;row-gap:10px}.bar nav{display:flex;margin-left:0;width:100%;overflow-x:auto;gap:20px;font-size:14px;white-space:nowrap;padding-bottom:4px}.cards{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.logo img{height:44px}.duo,.igrid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}}
+.names2{margin-top:28px;font-size:16px;color:#555}.names2 span{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-right:10px}.names2 a{margin-right:18px;border-bottom:1px solid var(--ln)}
