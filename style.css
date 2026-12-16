@@ -106,3 +106,5 @@ dialog#lb::backdrop{background:#f7f5f1}dialog#lb[open]{display:flex;flex-directi
 .ng{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:28px 22px;margin-bottom:8px}.nx{margin:0}.nx img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;mix-blend-mode:multiply}.nx figcaption{font-size:15px;color:var(--mute);margin-top:8px;border-top:1px solid var(--ln);padding-top:8px}
 
 .bar{flex-wrap:wrap;justify-content:center;row-gap:14px;column-gap:34px}.bar .logo{flex:0 0 100%;display:flex;justify-content:center}.bar nav{margin-left:0;flex-wrap:wrap;justify-content:center}
+
+.bar .logo img{width:min(600px,86vw);height:auto}
