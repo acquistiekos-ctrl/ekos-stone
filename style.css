@@ -108,3 +108,9 @@ dialog#lb::backdrop{background:#f7f5f1}dialog#lb[open]{display:flex;flex-directi
 .bar{flex-wrap:wrap;justify-content:center;row-gap:14px;column-gap:34px}.bar .logo{flex:0 0 100%;display:flex;justify-content:center}.bar nav{margin-left:0;flex-wrap:wrap;justify-content:center}
 
 .bar .logo img{width:min(600px,86vw);height:auto}
+
+.bar{flex-wrap:nowrap;justify-content:flex-start;row-gap:0;column-gap:28px}.bar .logo{flex:0 0 auto;display:block}.bar .logo img{width:min(600px,86vw);height:auto}.bar nav{margin-left:auto;flex-wrap:nowrap;justify-content:flex-end}
+@media(max-width:1300px){.bar{flex-wrap:wrap;row-gap:14px}.bar .logo img{width:min(520px,86vw)}.bar nav{margin-left:0;flex-wrap:wrap;justify-content:flex-start}}
+.bar nav a,.bar .req{white-space:nowrap}.bar nav{gap:22px}.bar .logo img{width:min(560px,86vw)}
+@media(min-width:1301px){.bar .logo img{width:calc(50vw - var(--g))}.bar nav{gap:18px}}
+@media(min-width:1301px){.bar{column-gap:20px}.bar nav{gap:14px;font-size:13px}.bar .req{font-size:13px}}
