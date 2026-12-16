@@ -114,3 +114,6 @@ dialog#lb::backdrop{background:#f7f5f1}dialog#lb[open]{display:flex;flex-directi
 .bar nav a,.bar .req{white-space:nowrap}.bar nav{gap:22px}.bar .logo img{width:min(560px,86vw)}
 @media(min-width:1301px){.bar .logo img{width:calc(50vw - var(--g))}.bar nav{gap:18px}}
 @media(min-width:1301px){.bar{column-gap:20px}.bar nav{gap:14px;font-size:13px}.bar .req{font-size:13px}}
+@media(min-width:1301px){.bar .logo img{width:calc(50vw - var(--g));height:110px;object-fit:fill}}
+@media(max-width:1300px){.bar .logo img{height:90px;width:min(520px,86vw);object-fit:fill}}
+@media(max-width:560px){.bar .logo img{height:64px;width:86vw}}
